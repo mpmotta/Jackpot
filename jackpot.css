@@ -1,0 +1,48 @@
+body {
+	background-color: #999;	
+}
+.jackpot{
+	width: 600px;
+	margin: auto;	
+}
+.row{
+	width: 496px;
+	margin: auto;
+	display: flex;
+	background-color: #000;	
+}
+.icons {
+  width: 150px;
+  height: 150px;
+  margin: auto;
+  animation: play 3s steps(12) infinite;
+  /* animation-play-state: paused;  */
+}
+
+.left{
+	 background: url('icons.png') center top;
+}
+.center{
+	 background: url('icons.png') center 500px;
+}
+.right{
+	 background: url('icons.png') center bottom;
+}
+#show1, #show2, #show3 {
+	display: none;	
+}
+#jogar{
+	display: block;
+	margin: 40px auto;
+	font-size: 30px;
+	color: #FFF;
+	background-color: #900;
+	padding: 10px 20px;
+	border: none;
+}
+
+
+
+@keyframes play {
+    100% { background-position: 0 1173px }
+}
